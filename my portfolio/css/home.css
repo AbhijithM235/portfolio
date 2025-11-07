@@ -1,0 +1,39 @@
+body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+        .hero {
+            background-image: url('https://via.placeholder.com/1920x1080/333333/ffffff?text=Computer+Engineering+Background');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh; /* Full-screen height */
+            display: flex;
+            align-items: center; /* Vertical center */
+            justify-content: center; /* Horizontal center */
+            position: relative;
+            color: white;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5); /* Semi-transparent overlay for better text readability */
+            z-index: 1;
+        }
+        .hero .container {
+            position: relative;
+            z-index: 2;
+            text-align: center; /* Center text within container */
+        }
+        .navbar {
+            position: absolute;
+            top: 0;
+            width: 100%;
+            z-index: 3;
+            background: rgba(0, 0, 0, 0.7); /* Semi-transparent navbar to blend with hero */
+        }

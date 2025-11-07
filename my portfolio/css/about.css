@@ -1,0 +1,31 @@
+ body {
+            background-image: url('https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg'); /* Free stock image of a coder at a laptop side view */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed; /* Optional: makes it fixed on scroll for a cool effect */
+        }
+        /* Overlay to ensure text readability over the image */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white overlay */
+            z-index: -1;
+        }
+        /* Ensure navbar and content stand out */
+        nav {
+            position: relative;
+            z-index: 10;
+        }
+        section {
+            position: relative;
+            z-index: 10;
+            background-color: rgba(255, 255, 255, 0.9); /* Slight background for the section */
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px 0;
+        }
